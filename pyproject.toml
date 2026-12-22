@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68,<76", "wheel"]
+requires = ["setuptools>=68,<85", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -39,7 +39,7 @@ all = [
   "google-auth>=2.30,<3",
 ]
 dev = [
-  "pytest>=8.0,<9",
+  "pytest>=8.0,<10",
   "ruff>=0.6,<1",
 ]
 
