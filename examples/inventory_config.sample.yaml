@@ -1,0 +1,72 @@
+workbook_title: "Example Corp, Cloud and External Asset Inventory"
+client_name: "Example Corp"
+classification: "Sample | Synthetic"
+prepared_by: "Security Team"
+document_version: "sample"
+output_prefix: "sample_inventory"
+refresh_note: "Regenerate with: mcai --config examples/inventory_config.sample.yaml --offline --formats all"
+
+offline:
+  internal_fixture: "fixtures/internal_assets.json"
+
+methodology:
+  - "This sample uses synthetic hostnames and RFC 5737 documentation addresses."
+  - "No cloud provider credentials or live customer data are required for offline generation."
+
+insights:
+  - "The sample demonstrates HTML, workbook, CSV, JSONL, metadata, and manifest generation."
+
+external:
+  dns_suffix_filter: [example.com, example.net]
+  recon_inputs:
+    - type: dnsx
+      path: "recon/dnsx.txt"
+    - type: httpx
+      path: "recon/httpx.txt"
+  ip_provider_rules:
+    - label: "Cloud provider A"
+      prefixes: ["192.0.2."]
+      ownership: "Client-controlled"
+    - label: "Cloud provider B"
+      prefixes: ["198.51.100."]
+      ownership: "Vendor-hosted"
+    - label: "CDN provider"
+      prefixes: ["203.0.113."]
+      ownership: "SaaS/CDN endpoint"
+  kind_rules:
+    - pattern: '^app\.'
+      label: "Application"
+    - pattern: '^vpn\.'
+      label: "Remote access"
+  findings:
+    app.example.com:
+      severity: HIGH
+      note: "Public application requires owner review."
+    vpn.example.com:
+      severity: LOW
+      note: "Remote access is protected by centralized authentication."
+    status.example.com:
+      severity: LOW
+      note: "Status endpoint is intentionally public and correlated to a reserved cloud IP."
+    devapp.example.com:
+      severity: HIGH
+      note: "Development authentication surface requires owner validation."
+    docs.example.net:
+      severity: MEDIUM
+      note: "Documentation endpoint exposes platform metadata and requires ownership review."
+  extra_assets:
+    - asset: "api.example.net, sample API"
+      ip: "198.51.100.60"
+      provider: "Cloud provider B"
+      kind: "API service"
+      severity: MEDIUM
+      exposure: "Synthetic vendor-hosted endpoint."
+      ownership: "Vendor-hosted"
+      internal: "Not linked to sample cloud inventory"
+  vendor_map:
+    - vendor: "Example SaaS Provider"
+      hosting: "Vendor cloud project"
+      ip: "198.51.100.60"
+      assets: "api.example.net"
+      cotenants: "Shared managed platform"
+      risk: "MEDIUM | Synthetic dependency example"

@@ -1,0 +1,58 @@
+# Runtime configuration and private input data
+cloud_asset_inventory[0-9]*.py
+inventory_config.yaml
+inventory_config.yml
+inventory_config.json
+.env
+.env.*
+!.env.example
+config.local.*
+secrets/
+.recon/
+/recon/
+/output/
+/dist/
+/build/
+
+# Generated deliverables
+*.xlsx
+*.html
+*.csv
+*.jsonl
+*_run.json
+*.pdf
+*.log
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+*service-account*.json
+*service_account*.json
+*.kubeconfig
+*.token
+*.secret
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+scan_terms.local

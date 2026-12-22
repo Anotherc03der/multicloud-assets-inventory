@@ -1,0 +1,6 @@
+https://app.example.com [200] [Example App] [nginx]
+https://status.example.com [200] [Example Status] [nginx]
+https://devapp.example.com [401] [Example DevApp] [envoy]
+https://vpn.example.com [302] [Example VPN] [nginx]
+https://careers.example.net [404] [Example Careers] [istio-envoy]
+https://docs.example.net [200] [Example Docs] [nginx]

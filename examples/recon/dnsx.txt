@@ -1,0 +1,7 @@
+app.example.com [A] [192.0.2.10]
+status.example.com [A] [192.0.2.11]
+devapp.example.com [A] [192.0.2.20]
+vpn.example.com [A] [203.0.113.20]
+careers.example.net [A] [198.51.100.30]
+docs.example.net [A] [198.51.100.80]
+ignored.other-domain.test [A] [192.0.2.200]

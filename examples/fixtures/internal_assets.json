@@ -1,0 +1,215 @@
+{
+  "oci_rows": [
+    {
+      "cloud": "OCI",
+      "tenancy": "example-tenancy",
+      "type": "Compute instance",
+      "name": "app-server-01",
+      "region": "me-sample-1",
+      "status": "RUNNING",
+      "ips": "192.0.2.10,10.0.1.10",
+      "extra": "VM.Standard.E5.Flex",
+      "comp": "production"
+    },
+    {
+      "cloud": "OCI",
+      "tenancy": "example-tenancy",
+      "type": "Compute instance",
+      "name": "db-server-01",
+      "region": "me-sample-1",
+      "status": "STOPPED",
+      "ips": "10.0.2.20",
+      "extra": "VM.Standard.E4.Flex",
+      "comp": "production"
+    },
+    {
+      "cloud": "OCI",
+      "tenancy": "example-tenancy",
+      "type": "VCN",
+      "name": "prod-vcn",
+      "region": "me-sample-1",
+      "status": "AVAILABLE",
+      "ips": "",
+      "extra": "cidr=10.0.0.0/16",
+      "comp": "network"
+    },
+    {
+      "cloud": "OCI",
+      "tenancy": "example-tenancy",
+      "type": "Subnet",
+      "name": "app-subnet",
+      "region": "me-sample-1",
+      "status": "AVAILABLE",
+      "ips": "",
+      "extra": "cidr=10.0.1.0/24 dhcp=True",
+      "comp": "network"
+    },
+    {
+      "cloud": "OCI",
+      "tenancy": "example-tenancy",
+      "type": "Network security group",
+      "name": "app-nsg",
+      "region": "me-sample-1",
+      "status": "AVAILABLE",
+      "ips": "",
+      "extra": "egress_rules=2",
+      "comp": "network"
+    },
+    {
+      "cloud": "OCI",
+      "tenancy": "example-tenancy",
+      "type": "Load balancer",
+      "name": "public-app-lb",
+      "region": "me-sample-1",
+      "status": "ACTIVE",
+      "ips": "192.0.2.10",
+      "extra": "internet-facing, flexible shape",
+      "comp": "production"
+    },
+    {
+      "cloud": "OCI",
+      "tenancy": "example-tenancy",
+      "type": "Object storage bucket",
+      "name": "example-archive",
+      "region": "me-sample-1",
+      "status": "ACTIVE",
+      "ips": "",
+      "extra": "tier=standard public=private",
+      "comp": "data"
+    },
+    {
+      "cloud": "OCI",
+      "tenancy": "example-tenancy",
+      "type": "OKE cluster",
+      "name": "example-oke",
+      "region": "me-sample-1",
+      "status": "ACTIVE",
+      "ips": "",
+      "extra": "k8s=v1.30.1",
+      "comp": "platform"
+    },
+    {
+      "cloud": "OCI",
+      "tenancy": "example-tenancy",
+      "type": "Reserved public IP",
+      "name": "status-edge-ip",
+      "region": "me-sample-1",
+      "status": "ACTIVE",
+      "ips": "192.0.2.11",
+      "extra": "assigned=True",
+      "comp": "network"
+    },
+    {
+      "cloud": "OCI",
+      "tenancy": "example-tenancy",
+      "type": "DNS zone",
+      "name": "example.com",
+      "region": "global",
+      "status": "ACTIVE",
+      "ips": "",
+      "extra": "scope=PUBLIC",
+      "comp": "network"
+    }
+  ],
+  "gcp_rows": [
+    {
+      "cloud": "GCP",
+      "tenancy": "example-project",
+      "type": "Compute instance",
+      "name": "api-01",
+      "region": "us-central1-a",
+      "status": "RUNNING",
+      "ips": "198.51.100.60,10.1.1.15",
+      "extra": "zone=us-central1-a e2-medium",
+      "comp": ""
+    },
+    {
+      "cloud": "GCP",
+      "tenancy": "example-project",
+      "type": "VPC network",
+      "name": "main-vpc",
+      "region": "global",
+      "status": "N/A",
+      "ips": "",
+      "extra": "mode=custom",
+      "comp": ""
+    },
+    {
+      "cloud": "GCP",
+      "tenancy": "example-project",
+      "type": "Firewall rule",
+      "name": "allow-https",
+      "region": "global",
+      "status": "INGRESS",
+      "ips": "",
+      "extra": "tcp:443 -> 0.0.0.0/0",
+      "comp": ""
+    },
+    {
+      "cloud": "GCP",
+      "tenancy": "example-project",
+      "type": "Subnet",
+      "name": "central-subnet",
+      "region": "us-central1",
+      "status": "READY",
+      "ips": "",
+      "extra": "cidr=10.1.1.0/24",
+      "comp": ""
+    },
+    {
+      "cloud": "GCP",
+      "tenancy": "example-project",
+      "type": "GKE cluster",
+      "name": "example-gke",
+      "region": "us-central1",
+      "status": "RUNNING",
+      "ips": "",
+      "extra": "nodes=3 version=1.30",
+      "comp": ""
+    },
+    {
+      "cloud": "GCP",
+      "tenancy": "example-project",
+      "type": "Cloud SQL",
+      "name": "orders-db",
+      "region": "us-central1",
+      "status": "RUNNABLE",
+      "ips": "10.1.2.30",
+      "extra": "postgres v15 private",
+      "comp": ""
+    },
+    {
+      "cloud": "GCP",
+      "tenancy": "example-project",
+      "type": "Cloud Run",
+      "name": "api-gateway",
+      "region": "us-central1",
+      "status": "READY",
+      "ips": "",
+      "extra": "ingress=all",
+      "comp": ""
+    },
+    {
+      "cloud": "GCP",
+      "tenancy": "example-project",
+      "type": "Storage bucket",
+      "name": "example-artifacts",
+      "region": "US",
+      "status": "pap-enforced",
+      "ips": "",
+      "extra": "class=STANDARD",
+      "comp": ""
+    },
+    {
+      "cloud": "GCP",
+      "tenancy": "example-project",
+      "type": "Reserved IP",
+      "name": "cdn-edge-ip",
+      "region": "global",
+      "status": "IN_USE",
+      "ips": "203.0.113.20",
+      "extra": "EXTERNAL",
+      "comp": ""
+    }
+  ]
+}
