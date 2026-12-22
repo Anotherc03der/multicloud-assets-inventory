@@ -2,8 +2,8 @@
 
 [![CI](https://github.com/Anotherc03der/multicloud-assets-inventory/actions/workflows/ci.yml/badge.svg)](https://github.com/Anotherc03der/multicloud-assets-inventory/actions/workflows/ci.yml)
 [![Security](https://github.com/Anotherc03der/multicloud-assets-inventory/actions/workflows/security.yml/badge.svg)](https://github.com/Anotherc03der/multicloud-assets-inventory/actions/workflows/security.yml)
-![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB)
-![License](https://img.shields.io/badge/license-Apache--2.0-blue)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-30363d?style=flat-square&labelColor=30363d)
+![License](https://img.shields.io/badge/license-Apache--2.0-30363d?style=flat-square&labelColor=30363d)
 
 **Read-only multi-cloud inventory generator for internal cloud resources and externally reachable assets.**
 
